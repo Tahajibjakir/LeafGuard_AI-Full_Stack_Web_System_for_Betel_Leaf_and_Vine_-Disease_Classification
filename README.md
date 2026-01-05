@@ -7,12 +7,12 @@ This project provides an end-to-end intelligent solution that allows users to up
 <img width="1341" height="594" alt="Image" src="https://github.com/user-attachments/assets/3f2b7ef2-749e-4b7b-9b85-c49cc7663ff9" />
 
 ## Key Features
-📷 Image upload with live preview (React)
-⚡ Real-time prediction using a deep learning model
-🔌 REST-based communication between frontend, backend, and model
-📊 Confidence score for each prediction
-🎯 Clean, responsive UI focused on usability
-🧩 Modular and scalable system architecture
+1. Image upload with live preview (React)
+2. Real-time prediction using a deep learning model
+3. REST-based communication between frontend, backend, and model
+4. Confidence score for each prediction
+5. Clean, responsive UI focused on usability
+6. Modular and scalable system architecture
 
 ## System Architecture
 <img width="403" height="308" alt="Image" src="https://github.com/user-attachments/assets/5c456fa4-68ca-47b9-bffa-dd5e26b4ecd8" />
